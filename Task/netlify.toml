@@ -1,0 +1,18 @@
+[build]
+  command = "npx expo export -p web"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# Serve the dynamic task route template for any task ID
+[[redirects]]
+  from = "/task/:id"
+  to = "/task/[id].html"
+  status = 200
+
+# Fallback for any unmatched route (client-side routing)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

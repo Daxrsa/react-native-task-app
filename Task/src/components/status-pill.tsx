@@ -26,6 +26,6 @@ const styles = StyleSheet.create({
     alignSelf: 'flex-start',
     paddingHorizontal: Spacing.two,
     paddingVertical: 2,
-    borderRadius: Spacing.three,
+    borderRadius: 4,
   },
 });

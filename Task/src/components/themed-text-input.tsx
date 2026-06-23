@@ -23,7 +23,7 @@ export const ThemedTextInput = forwardRef<TextInput, ThemedTextInputProps>(funct
         {
           color: theme.text,
           backgroundColor: theme.backgroundElement,
-          borderColor: invalid ? '#e5484d' : 'transparent',
+          borderColor: invalid ? '#e5484d' : '#DDDDE0',
         },
         style,
       ]}
@@ -34,7 +34,7 @@ export const ThemedTextInput = forwardRef<TextInput, ThemedTextInputProps>(funct
 
 const styles = StyleSheet.create({
   input: {
-    borderRadius: Spacing.three,
+    borderRadius: 6,
     paddingHorizontal: Spacing.three,
     paddingVertical: Spacing.two + 2,
     fontSize: 16,

@@ -56,7 +56,7 @@ const styles = StyleSheet.create({
   chip: {
     paddingHorizontal: Spacing.three,
     paddingVertical: Spacing.one,
-    borderRadius: 999,
+    borderRadius: 6,
   },
   pressed: {
     opacity: 0.7,

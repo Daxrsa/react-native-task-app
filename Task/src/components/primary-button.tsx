@@ -63,7 +63,7 @@ function variantPalette(variant: PrimaryButtonProps['variant']) {
 
 const styles = StyleSheet.create({
   base: {
-    borderRadius: Spacing.three,
+    borderRadius: 6,
     paddingVertical: Spacing.two + 2,
     paddingHorizontal: Spacing.four,
     alignItems: 'center',
